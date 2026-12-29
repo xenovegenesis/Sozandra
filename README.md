@@ -1,3 +1,26 @@
-Play as a brave knight in a simple, classic retro adventure. A dark priest has taken a maiden to his temple, where she is to be sacrificed in a grim ritual. Your mission is clear: enter the temple, confront the priest, and rescue her before it is too late.
-Fight your way through straightforward challenges and a handful of enemies standing in your path. With basic combat and clean, old-school gameplay, every step brings you closer to the final encounter. There are no sprawling worlds or complicated systems—just you, your sword, and the determination to save the damsel.
-Can you defeat the priest and stop the sacrifice in time.
+# Sozandra
+
+### A Classic Retro Knight Adventure
+
+Step into the role of a brave knight in a classic, retro-inspired adventure.
+
+A dark priest has taken a maiden to his temple, intending to sacrifice her in a sinister ritual. Your mission is to venture into the temple, confront the priest, and rescue her before it's too late.
+
+## Gameplay
+
+Fight your way through a series of straightforward challenges and enemies standing between you and your objective.
+
+Featuring simple combat mechanics and traditional old-school gameplay, Sozandra focuses on the essentials of a classic adventure:
+
+- **Combat:** Face enemies using your sword.
+- **Exploration:** Make your way through the temple.
+- **Challenges:** Overcome obstacles on your path.
+- **Final Encounter:** Confront the priest and attempt to stop the ritual.
+
+## The Objective
+
+There are no sprawling open worlds or complicated systems. Just a knight, a sword, and a mission.
+
+Enter the temple, defeat the priest, and save the maiden.
+
+**Can you stop the sacrifice in time?**
